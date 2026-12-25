@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/2bbf3191-ed92-47f9-bca4-a2a7fbf4dd28)
+<img width="1584" height="396" alt="Nima_LinkedIn_Banner_Dark (1)" src="https://github.com/user-attachments/assets/f192ce1e-b76b-4265-b6eb-7501688a9ff7" />
 
 
 
