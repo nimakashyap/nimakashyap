@@ -1,48 +1,28 @@
-<img width="1584" height="396" alt="Nima_LinkedIn_Banner_Dark (1)" src="https://github.com/user-attachments/assets/f192ce1e-b76b-4265-b6eb-7501688a9ff7" />
+<img width="1584" height="396" alt="Nima Kashyap banner" src="https://github.com/user-attachments/assets/f192ce1e-b76b-4265-b6eb-7501688a9ff7" />
 
+## Hi, I am Nima Kashyap 👋
 
+**BI Lead & Architect** with nearly 15 years of experience, certified in Microsoft Fabric (DP-600) and Power BI (PL-300).
 
+![BI Lead](https://img.shields.io/badge/BI%20Lead-purple)
+![BI Architect](https://img.shields.io/badge/BI%20Architect-blue)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-purple)
+![Power BI](https://img.shields.io/badge/Power%20BI-blue)
+![DAX](https://img.shields.io/badge/DAX-red)
+![Power Query](https://img.shields.io/badge/Power%20Query-purple)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-blue)
+![Data Modelling](https://img.shields.io/badge/Data%20Modelling-red)
+![Medallion Architecture](https://img.shields.io/badge/Medallion%20Architecture-purple)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-blue)
+![Python](https://img.shields.io/badge/Python-red)
+![PySpark](https://img.shields.io/badge/PySpark-purple)
+![Azure Data Factory](https://img.shields.io/badge/Azure%20Data%20Factory-blue)
+![BigQuery](https://img.shields.io/badge/BigQuery-red)
+![Row-Level Security](https://img.shields.io/badge/Row--Level%20Security-purple)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-blue)
+![GenAI](https://img.shields.io/badge/GenAI-red)
+![Claude](https://img.shields.io/badge/Claude-purple)
+![MCP Server](https://img.shields.io/badge/MCP%20Server-blue)
+![Copilot Studio](https://img.shields.io/badge/Copilot%20Studio-red)
 
-##                                                                             Hi, I am Nima Kashyap👋
-I'm a Certified 
-          Power Bi Developer 💹, Data Analyst 💻 and Finance professional
-
-![Static Badge](https://img.shields.io/badge/Power%20BI%20Developer-purple)
-![Static Badge](https://img.shields.io/badge/Data%20Analyst-blue)
-![Static Badge](https://img.shields.io/badge/Python-purple)
-![Static Badge](https://img.shields.io/badge/Google%20Cloud-blue)
-![Static Badge](https://img.shields.io/badge/Big%20Query-red)
-![Static Badge](https://img.shields.io/badge/Financial%20Analyst-purple)
-![Static Badge](https://img.shields.io/badge/Data%20Visualization-red)
-![Static Badge](https://img.shields.io/badge/Data%20Transformation-blue)
-![Static Badge](https://img.shields.io/badge/Data%20Modeling-red)
-![Static Badge](https://img.shields.io/badge/Power%20Query-purple)
-![Static Badge](https://img.shields.io/badge/Microsoft%20Excel-blue)
-![Static Badge](https://img.shields.io/badge/Share%20Point-purple)
-![Static Badge](https://img.shields.io/badge/Jira-blue)
-![Static Badge](https://img.shields.io/badge/Reporting-red)
-![Static Badge](https://img.shields.io/badge/Financial%20Analyst-purple)
-![Static Badge](https://img.shields.io/badge/Dashboard-blue)
-![Static Badge](https://img.shields.io/badge/Dax-red)
-![Static Badge](https://img.shields.io/badge/SQL%20Server-purple)
-![Static Badge](https://img.shields.io/badge/LinkedIn-blue)
-
-
-
-          
-
-I love the process of solving complex business problems using data and the challenge of finding out-of-the-box approaches and applying them. My GitHub profile showcases projects in Data Analytics, Power BI, Google Cloud, Python, ETL, SQL Server, and Tableau. My experience as a Power BI Developer, Data Analyst, and Financial Analyst allows me to approach data-driven challenges with a strategic, financial perspective, ensuring that solutions are both actionable and aligned with business goals. I thrive on transforming raw data into valuable insights, helping organizations optimize their performance and make informed decisions based on accurate data analysis
-<!--
-**nimakashyap/nimakashyap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I design enterprise BI solutions with Microsoft Fabric and Power BI, and use GenAI to automate reporting. My background in finance helps me connect data to real business decisions.
